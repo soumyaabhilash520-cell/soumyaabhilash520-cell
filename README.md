@@ -1,16 +1,13 @@
-## Hi there 👋
+<div align="center"> <img height="150" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" alt="Coding animation" /> </div>
+<div align="center"> <a href="https://github.com/soumyaabhilash520-cell"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" height="25" alt="GitHub" /> </a> <a href="mailto:soumyaabhilash520@gmail.com"> <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="25" alt="Email" /> </a> </div>
+<h1 align="center">Hey there 👋</h1>
+<h3 align="left">💫 About Me</h3> <p align="left"> I'm Soumya Abhilash Pradhan, currently pursuing my undergraduate degree.<br><br> - 🎓 Pursuing my UG<br> - 💻 Learning C, C++, Java & JavaScript<br> - ☁️ My main goal is to build a career in Cloud Computing<br> - 🚀 Interested in programming, software development and cloud technologies </p>
+<h3 align="left">🛠️ Languages & Tools</h3> <div align="left"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" alt="C" /> <img width="12" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="C++" /> <img width="12" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="Java" /> <img width="12" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="JavaScript" /> <img width="12" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40" alt="PHP" /> <img width="12" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40" alt="C#" /> <img width="12" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="Docker" /> <img width="12" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" height="40" alt="Kubernetes" /> </div>
+<h3 align="left">🌐 Connect With Me</h3> <div align="left"> <a href="https://github.com/soumyaabhilash520-cell"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /> </a> <a href="mailto:soumyaabhilash520@gmail.com"> <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /> </a> </div>
+<h3 align="left">🔥 GitHub Stats</h3> <div align="center"> <img src="https://github-readme-stats.vercel.app/api?username=soumyaabhilash520-cell&theme=dark&hide_border=true&include_all_commits=true&count_private=false" alt="GitHub Stats" /> <br/> <img src="https://nirzak-streak-stats.vercel.app/?user=soumyaabhilash520-cell&theme=dark&hide_border=true" alt="GitHub Streak" /> <br/> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=soumyaabhilash520-cell&theme=dark&hide_border=true&include_all_commits=true&count_private=false&layout=compact" alt="Top Languages" /> </div>
+<h3 align="left">📈 Profile Views</h3> <div align="center"> <img src="https://komarev.com/ghpvc/?username=soumyaabhilash520-cell&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" /> </div>
+<div align="center">
 
-<!--
-**soumyaabhilash520-cell/soumyaabhilash520-cell** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+⭐ Thanks for visiting my profile! ⭐
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
